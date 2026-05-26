@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# SQLite database (local data)
+backend/todos.db
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+
+# OS
+.DS_Store
+Thumbs.db
+
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Windows
+Thumbs.db
+Desktop.ini
